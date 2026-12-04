@@ -40,7 +40,7 @@
 <p class="meta">The Portuguese version (<a href="privacy.html">privacy.html</a>) is the reference text.</p>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Slime Story: Farm &amp; Craft — Rigamura Studios<br>Last updated: 2026-11-12</p>
+<p class="meta">Slime Story: Farm &amp; Craft — Rigamura Studios<br>Last updated: 2026-12-04</p>
 
 <h2>1. Who controls your data</h2>
 <p>Rigamura Studios is the controller of the personal data processed in this game, under the Brazilian General Data Protection Law (LGPD, Law 13.709/2018) and, where applicable, other data protection laws. Because we are a small studio, we have not formally appointed a Data Protection Officer (DPO). Instead, we keep an active contact channel for any request about your data: <a href="mailto:rigamurastudios@gmail.com">rigamurastudios@gmail.com</a>.</p>
@@ -53,13 +53,15 @@
   <tr><td>Google Play Games link (optional)</td><td>If you choose to link your Google account, we keep only the confirmation of the link, never your email or your real Google name.</td></tr>
   <tr><td>Player name</td><td>The nickname you choose to type in your Profile, stored on your device and synced in your save.</td></tr>
   <tr><td>Game progress data</td><td>Level, items, farm, achievements: the save itself.</td></tr>
-  <tr><td>Public card and friends</td><td>If you use the social features, we publish a card with your nickname, level, title, slime color and accessories, amount of Gold and Essence, and the Tower floor you are on. It is visible to your friends and in the rankings among friends (and you see your friends' cards). We also store your friend code, your friend list, and the gifts sent and received.</td></tr>
+  <tr><td>Public card and friends</td><td>If you use the social features, we publish a card with your nickname, level, title, slime color and accessories, amount of Gold and Essence, the Tower floor you are on, and whether you are in the Slime Club (a badge on the card). It is visible to your friends and in the rankings among friends (and you see your friends' cards). We also store your friend code, your friend list, and the gifts sent and received.</td></tr>
   <tr><td>Purchased product IDs</td><td>Which items you bought inside the app. We never receive payment or card data, which stays with Google. When the game starts, it may query Google Play to recover purchases your account already made (for example, on a new device).</td></tr>
+  <tr><td>Slime Club purchases</td><td>When you buy the Club, our server checks the purchase with Google Play and stores, linked to your player ID: the purchase receipt and Google Play order number, the purchase date and the date the Club ends, the months whose exclusive item you received, and the last daily reward day claimed. This is used to unlock the Club, prevent the same purchase from being used twice or by another account, and end the Club if the purchase is refunded. We never receive payment or card data.</td></tr>
   <tr><td>Support and error log</td><td>A short technical history tied to your player ID, used only for support and game stability: errors that occurred (technical message, how many times, game version), purchase results and support events.</td></tr>
   <tr><td>Currency and XP history</td><td>A record of recent Gold, Essence and XP movements (amount, where in the game it happened and the balance afterwards), used to investigate reports such as "I lost coins" and game balance problems.</td></tr>
   <tr><td>Technical device information</td><td>Device model, Android version, amount of memory (RAM), game version, platform type and date/time of the last connection. We do not collect IMEI, serial number, location or the list of installed apps.</td></tr>
   <tr><td>Age bracket + consent</td><td>In the Age Gate we compute your age bracket (not the date of birth itself, which is discarded) and store when you accepted the Terms.</td></tr>
   <tr><td>Public farm (snapshot)</td><td>A compact summary of your farm's state (only which plots are ready to harvest), visible to anyone who visits as a friend.</td></tr>
+  <tr><td>Session identifier</td><td>A random number generated each time you open the game, used only to warn when the same account is open on two devices at the same time (so one save does not overwrite the other). It is not stored on the device, does not come from the hardware or the system, and is kept in the cloud together with your save, tied to your player ID.</td></tr>
   <tr><td>Security history</td><td>To detect fraud and problems with purchases and refunds, we keep for up to 90 days a technical history tied to your player ID, with level, XP, Gold, Essence, purchased items, date of first launch, the save's clock and purchase results. It does not include your name or device information, and it is kept on a studio computer, not on publicly accessible servers. We also record in your save when a purchase in the save is not confirmed by Google Play.</td></tr>
   <tr><td>Account restriction</td><td>If an account is restricted for abuse or fraud (for example, exploiting bugs or abusing refunds), we store the restriction flag, the reason and the date, tied to your player ID. The restriction blocks the social features and the Store; solo play keeps working.</td></tr>
   <tr><td>Support contact</td><td>If you write to us, we receive your email address and whatever you tell us in the message (including your support code and your Google Play order number, if you send them). We use it only to answer you and solve your case.</td></tr>
@@ -87,9 +89,9 @@
 <ul>
   <li><strong>Unity Gaming Services</strong> (Authentication + Cloud Save): hosts your player ID and your progress data;</li>
   <li><strong>Google Play Games Services</strong>: used only if you choose to link your account;</li>
-  <li><strong>Google Play Billing</strong>: processes in-app purchases and tells the game which purchases your account already made;</li>
+  <li><strong>Google Play Billing</strong>: processes in-app purchases and tells the game which purchases your account already made; our server also queries Google Play to confirm Slime Club purchases and whether any was refunded;</li>
   <li><strong>Unity LevelPlay</strong> and partner ad networks: show the optional ads and may process the device's advertising identifier, under their own policies;</li>
-  <li><strong>Unity Cloud Code and Remote Config</strong>: run server functions (friends, gifts, server clock) and deliver remote game settings.</li>
+  <li><strong>Unity Cloud Code and Remote Config</strong>: run server functions (friends, gifts, server clock, confirmation of Slime Club purchases) and deliver remote game settings.</li>
 </ul>
 <p>Progress data, the public card and the security history are our responsibility. The security history is kept on a studio computer and consulted only by our team.</p>
 

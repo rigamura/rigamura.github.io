@@ -38,7 +38,7 @@
 
 
 <h1>Política de Privacidade</h1>
-<p class="meta">Slime Story: Farm &amp; Craft — Rigamura Studios<br>Última atualização: 12/11/2026</p>
+<p class="meta">Slime Story: Farm &amp; Craft — Rigamura Studios<br>Última atualização: 04/12/2026</p>
 
 <h2>1. Quem é o controlador dos dados</h2>
 <p>A Rigamura Studios é a controladora dos dados pessoais tratados neste jogo, nos termos da Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Por sermos um estúdio de pequeno porte, não temos um Encarregado (DPO) formalmente nomeado — em vez disso, mantemos um canal de contato ativo pra qualquer solicitação sobre seus dados: <a href="mailto:rigamurastudios@gmail.com">rigamurastudios@gmail.com</a>.</p>
@@ -51,13 +51,15 @@
   <tr><td>Vínculo com Google Play Games (opcional)</td><td>Se você optar por vincular sua conta Google, guardamos só a confirmação do vínculo — nunca seu e-mail ou nome real do Google.</td></tr>
   <tr><td>Nome de jogador</td><td>O apelido que você escolhe digitar no Perfil — armazenado localmente no aparelho e sincronizado no seu save.</td></tr>
   <tr><td>Dados de progresso do jogo</td><td>Nível, itens, fazenda, conquistas — o "save" propriamente dito.</td></tr>
-  <tr><td>Cartão público e amigos</td><td>Se você usar os recursos sociais, publicamos um cartão com seu apelido, nível, título, cor e acessórios do slime, quantidade de Ouro e Essência e o andar da Torre em que você está. Ele é visível aos seus amigos e aos rankings entre amigos (e você vê o dos seus amigos). Também guardamos o código de amigo, a lista de amigos e os presentes enviados e recebidos.</td></tr>
+  <tr><td>Cartão público e amigos</td><td>Se você usar os recursos sociais, publicamos um cartão com seu apelido, nível, título, cor e acessórios do slime, quantidade de Ouro e Essência, o andar da Torre em que você está e se você está no Clube do Slime (um selo no cartão). Ele é visível aos seus amigos e aos rankings entre amigos (e você vê o dos seus amigos). Também guardamos o código de amigo, a lista de amigos e os presentes enviados e recebidos.</td></tr>
   <tr><td>IDs de produtos comprados</td><td>Quais itens você comprou dentro do app — nunca dados de pagamento/cartão, que ficam só com o Google. Ao abrir o jogo, ele pode consultar a Google Play para recuperar compras que a sua conta já fez (por exemplo, em um aparelho novo).</td></tr>
+  <tr><td>Compras do Clube do Slime</td><td>Quando você compra o Clube, nosso servidor confere a compra com o Google Play e guarda, ligado ao seu ID de jogador: o comprovante e o número do pedido da compra, a data da compra e do fim do Clube, os meses cujo item exclusivo você ganhou e o último dia de recompensa resgatado. Isso serve para liberar o Clube, impedir que a mesma compra seja usada duas vezes ou por outra conta, e encerrar o Clube se a compra for reembolsada. Nunca recebemos dados de pagamento ou cartão.</td></tr>
   <tr><td>Registro de suporte e erros</td><td>Um histórico técnico curto, ligado ao seu ID de jogador, usado só pra suporte e estabilidade do jogo: erros que ocorreram (mensagem técnica, quantas vezes, versão do jogo), resultado de compras e eventos de suporte.</td></tr>
   <tr><td>Histórico de moedas e XP</td><td>Um registro dos movimentos recentes de Ouro, Essência e XP (valor, em que parte do jogo ocorreu e o saldo depois), pra investigar relatos como "perdi moedas" e problemas de equilíbrio do jogo.</td></tr>
   <tr><td>Informações técnicas do aparelho</td><td>Modelo do aparelho, versão do Android, quantidade de memória (RAM), versão do jogo, tipo de plataforma e data/hora da última conexão. Não coletamos IMEI, número de série, localização nem a lista de aplicativos instalados.</td></tr>
   <tr><td>Faixa etária + consentimento</td><td>No Portal de Idade, calculamos sua faixa etária (não a data de nascimento em si, que é descartada) e guardamos quando você aceitou os Termos.</td></tr>
   <tr><td>Fazenda pública (snapshot)</td><td>Um resumo compacto do estado da sua fazenda (só quais terrenos estão prontos pra colher), visível a quem visita como amigo.</td></tr>
+  <tr><td>Identificador de sessão</td><td>Um número aleatório gerado a cada vez que você abre o jogo, usado só para avisar quando a mesma conta está aberta em dois aparelhos ao mesmo tempo (para um save não apagar o outro). Ele não é guardado no aparelho, não vem do hardware nem do sistema e fica na nuvem junto com o seu save, ligado ao seu ID de jogador.</td></tr>
   <tr><td>Histórico de segurança</td><td>Para detectar fraudes e problemas com compras e reembolsos, guardamos por até 90 dias um histórico técnico, ligado ao seu ID de jogador, com nível, XP, Ouro, Essência, itens comprados, data do primeiro acesso, relógio do save e resultados de compras. Ele não inclui seu nome nem informações do seu aparelho, e fica em um computador do estúdio, não em servidores abertos ao público. Também registramos, no seu save, quando uma compra do save não é confirmada pela Google Play.</td></tr>
   <tr><td>Restrição de conta</td><td>Se uma conta for restringida por abuso ou fraude (por exemplo, exploração de falhas ou reembolsos abusivos), guardamos a marca da restrição, o motivo e a data, ligados ao seu ID de jogador. A restrição bloqueia os recursos sociais e a Loja; o jogo solo continua funcionando.</td></tr>
   <tr><td>Contato de suporte</td><td>Se você nos escrever, recebemos seu endereço de e-mail e o que você contar na mensagem (inclusive o código de suporte e o número do pedido da Google Play, se enviar). Usamos só para responder e resolver o seu caso.</td></tr>
@@ -85,9 +87,9 @@
 <ul>
   <li><strong>Unity Gaming Services</strong> (Authentication + Cloud Save) — hospeda seu ID de jogador e seus dados de progresso;</li>
   <li><strong>Google Play Games Services</strong> — usado só se você optar por vincular sua conta;</li>
-  <li><strong>Google Play Billing</strong> — processa compras dentro do app e informa ao jogo quais compras a sua conta já fez;</li>
+  <li><strong>Google Play Billing</strong> — processa compras dentro do app e informa ao jogo quais compras a sua conta já fez; nosso servidor também consulta o Google Play para confirmar as compras do Clube do Slime e saber se alguma foi reembolsada;</li>
   <li><strong>Unity LevelPlay</strong> e redes de anúncios parceiras — exibem os anúncios opcionais e podem tratar o identificador de publicidade do aparelho, segundo as políticas próprias deles;</li>
-  <li><strong>Unity Cloud Code e Remote Config</strong> — executam funções do servidor (amigos, presentes, relógio do servidor) e entregam ajustes remotos do jogo.</li>
+  <li><strong>Unity Cloud Code e Remote Config</strong> — executam funções do servidor (amigos, presentes, relógio do servidor, confirmação das compras do Clube do Slime) e entregam ajustes remotos do jogo.</li>
 </ul>
 <p>Os dados de progresso, o cartão público e o histórico de segurança ficam sob nossa responsabilidade. O histórico de segurança é guardado em um computador do estúdio e consultado só pela equipe.</p>
 
