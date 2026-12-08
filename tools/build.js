@@ -28,14 +28,14 @@ const STR = {
     gameTitle: 'Uma fazenda tranquila, cheia de coisas para descobrir',
     gameLead: 'Uma clareira mágica no meio da floresta, um caldeirão borbulhando e um slime mago cheio de vontade de cuidar de tudo. Feito para relaxar alguns minutos por vez.',
     feats: [
-      ['🌱', 'Plante e colha', 'Semeie os canteiros em volta do caldeirão, regue e colha arrastando o dedo. Seu slime continua cuidando da fazenda enquanto você está fora.'],
-      ['🧪', 'Poções, pratos e itens', 'Use o Caldeirão para transmutar materiais, cozinhar receitas e preparar poções. Descubra receitas novas e fabrique acessórios raros.'],
-      ['🎩', 'Vista seu slime', 'Centenas de chapéus, asas, cajados, mantos e cores para montar o visual que é a sua cara, do fofo ao lendário.'],
-      ['🎮', 'Minijogos', 'Memória, Chuva do Céu, Combina Três, Estoura Bolhas e o Restaurante Mágico da Clareira, para quando der vontade de algo mais agitado.'],
-      ['🗼', 'Torre Infinita', 'Suba andar por andar, escolha a jogada certa a cada turno e enfrente rivais e Guardiões cada vez mais fortes.'],
-      ['👋', 'Amigos', 'Troque presentes, visite a fazenda dos amigos e receba os slimes deles passeando pela sua clareira.'],
-      ['🌙', 'Um mundo vivo', 'Dia e noite acompanham o relógio de verdade. Tem chuva, trovoada, vaga-lumes e temporadas que mudam a clareira ao longo do ano.'],
-      ['📖', 'Uma história para descobrir', 'Encontre fragmentos de memória e monte, página por página, o Álbum com a história do slime.'],
+      ['seeds', 'Plante e colha', 'Semeie os canteiros em volta do caldeirão, regue e colha arrastando o dedo. Seu slime continua cuidando da fazenda enquanto você está fora.'],
+      ['cauldron', 'Poções, pratos e itens', 'Use o Caldeirão para transmutar materiais, cozinhar receitas e preparar poções. Descubra receitas novas e fabrique acessórios raros.'],
+      ['wardrobe', 'Vista seu slime', 'Centenas de chapéus, asas, cajados, mantos e cores para montar o visual que é a sua cara, do fofo ao lendário.'],
+      ['minigames', 'Minijogos', 'Memória, Chuva do Céu, Combina Três, Estoura Bolhas e o Restaurante Mágico da Clareira, para quando der vontade de algo mais agitado.'],
+      ['tower', 'Torre Infinita', 'Suba andar por andar, escolha a jogada certa a cada turno e enfrente rivais e Guardiões cada vez mais fortes.'],
+      ['friends', 'Amigos', 'Troque presentes, visite a fazenda dos amigos e receba os slimes deles passeando pela sua clareira.'],
+      ['world', 'Um mundo vivo', 'Dia e noite acompanham o relógio de verdade. Tem chuva, trovoada, vaga-lumes e temporadas que mudam a clareira ao longo do ano.'],
+      ['album', 'Uma história para descobrir', 'Encontre fragmentos de memória e monte, página por página, o Álbum com a história do slime.'],
     ],
     galleryTitle: 'Imagens do jogo',
     shots: ['Plante, colha e veja sua fazenda crescer', 'Vista seu slime do seu jeito', 'Crie poções, pratos e itens raros', 'Minijogos para qualquer hora', 'Suba a Torre Infinita, andar por andar', 'Um cantinho para relaxar', 'Receba a visita dos amigos', 'Descubra a história, memória por memória'],
@@ -58,14 +58,14 @@ const STR = {
     gameTitle: 'A peaceful farm, full of things to discover',
     gameLead: 'A magical clearing deep in the forest, a bubbling cauldron and a little wizard slime ready to take care of it all. Made to be enjoyed a few minutes at a time.',
     feats: [
-      ['🌱', 'Plant and harvest', 'Sow the plots around the cauldron, water them and harvest with a swipe of your finger. Your slime keeps tending the farm while you are away.'],
-      ['🧪', 'Potions, dishes and items', 'Use the Cauldron to transmute materials, cook recipes and brew potions. Discover new recipes and craft rare accessories.'],
-      ['🎩', 'Dress up your slime', 'Hundreds of hats, wings, staffs, cloaks and colors to create a look that is all yours, from cute to legendary.'],
-      ['🎮', 'Mini games', 'Memory, Sky Catch, Match Three, Bubble Pop and the Magic Restaurant of the Clearing, for when you feel like something livelier.'],
-      ['🗼', 'Infinite Tower', 'Climb floor by floor, pick the right move each turn and face stronger and stronger rivals and Guardians.'],
-      ['👋', 'Friends', 'Trade gifts, visit your friends\' farms and watch their slimes stroll through your clearing.'],
-      ['🌙', 'A living world', 'Day and night follow the real clock. There is rain, thunder, fireflies and seasons that change the clearing throughout the year.'],
-      ['📖', 'A story to uncover', 'Find memory fragments and piece together, page by page, the Album that tells the slime\'s story.'],
+      ['seeds', 'Plant and harvest', 'Sow the plots around the cauldron, water them and harvest with a swipe of your finger. Your slime keeps tending the farm while you are away.'],
+      ['cauldron', 'Potions, dishes and items', 'Use the Cauldron to transmute materials, cook recipes and brew potions. Discover new recipes and craft rare accessories.'],
+      ['wardrobe', 'Dress up your slime', 'Hundreds of hats, wings, staffs, cloaks and colors to create a look that is all yours, from cute to legendary.'],
+      ['minigames', 'Mini games', 'Memory, Sky Catch, Match Three, Bubble Pop and the Magic Restaurant of the Clearing, for when you feel like something livelier.'],
+      ['tower', 'Infinite Tower', 'Climb floor by floor, pick the right move each turn and face stronger and stronger rivals and Guardians.'],
+      ['friends', 'Friends', 'Trade gifts, visit your friends\' farms and watch their slimes stroll through your clearing.'],
+      ['world', 'A living world', 'Day and night follow the real clock. There is rain, thunder, fireflies and seasons that change the clearing throughout the year.'],
+      ['album', 'A story to uncover', 'Find memory fragments and piece together, page by page, the Album that tells the slime\'s story.'],
     ],
     galleryTitle: 'Screenshots',
     shots: ['Plant, harvest and watch your farm grow', 'Dress up your slime your way', 'Brew potions, cook and craft rare items', 'Mini games for any time', 'Climb the Infinite Tower, floor by floor', 'A cozy corner to unwind', 'Welcome your friends for a visit', 'Uncover the story, memory by memory'],
@@ -88,14 +88,14 @@ const STR = {
     gameTitle: 'Una granja tranquila, llena de cosas por descubrir',
     gameLead: 'Un claro mágico en medio del bosque, un caldero burbujeante y un slime mago con muchas ganas de cuidarlo todo. Hecho para relajarte unos minutos a la vez.',
     feats: [
-      ['🌱', 'Planta y cosecha', 'Siembra las parcelas alrededor del caldero, riégalas y cosecha deslizando el dedo. Tu slime sigue cuidando la granja mientras no estás.'],
-      ['🧪', 'Pociones, platos y objetos', 'Usa el Caldero para transmutar materiales, cocinar recetas y preparar pociones. Descubre recetas nuevas y fabrica accesorios raros.'],
-      ['🎩', 'Viste a tu slime', 'Cientos de sombreros, alas, báculos, mantos y colores para armar un look a tu gusto, de lo tierno a lo legendario.'],
-      ['🎮', 'Minijuegos', 'Memoria, Lluvia del Cielo, Combina Tres, Revienta Burbujas y el Restaurante Mágico del Claro, para cuando quieras algo más movido.'],
-      ['🗼', 'Torre Infinita', 'Sube piso por piso, elige la jugada correcta en cada turno y enfréntate a rivales y Guardianes cada vez más fuertes.'],
-      ['👋', 'Amigos', 'Intercambia regalos, visita las granjas de tus amigos y recibe a sus slimes paseando por tu claro.'],
-      ['🌙', 'Un mundo vivo', 'El día y la noche siguen el reloj real. Hay lluvia, truenos, luciérnagas y temporadas que cambian el claro a lo largo del año.'],
-      ['📖', 'Una historia por descubrir', 'Encuentra fragmentos de memoria y arma, página por página, el Álbum con la historia del slime.'],
+      ['seeds', 'Planta y cosecha', 'Siembra las parcelas alrededor del caldero, riégalas y cosecha deslizando el dedo. Tu slime sigue cuidando la granja mientras no estás.'],
+      ['cauldron', 'Pociones, platos y objetos', 'Usa el Caldero para transmutar materiales, cocinar recetas y preparar pociones. Descubre recetas nuevas y fabrica accesorios raros.'],
+      ['wardrobe', 'Viste a tu slime', 'Cientos de sombreros, alas, báculos, mantos y colores para armar un look a tu gusto, de lo tierno a lo legendario.'],
+      ['minigames', 'Minijuegos', 'Memoria, Lluvia del Cielo, Combina Tres, Revienta Burbujas y el Restaurante Mágico del Claro, para cuando quieras algo más movido.'],
+      ['tower', 'Torre Infinita', 'Sube piso por piso, elige la jugada correcta en cada turno y enfréntate a rivales y Guardianes cada vez más fuertes.'],
+      ['friends', 'Amigos', 'Intercambia regalos, visita las granjas de tus amigos y recibe a sus slimes paseando por tu claro.'],
+      ['world', 'Un mundo vivo', 'El día y la noche siguen el reloj real. Hay lluvia, truenos, luciérnagas y temporadas que cambian el claro a lo largo del año.'],
+      ['album', 'Una historia por descubrir', 'Encuentra fragmentos de memoria y arma, página por página, el Álbum con la historia del slime.'],
     ],
     galleryTitle: 'Imágenes del juego',
     shots: ['Planta, cosecha y mira crecer tu granja', 'Viste a tu slime a tu manera', 'Crea pociones, platos y objetos raros', 'Minijuegos para cualquier momento', 'Sube la Torre Infinita, piso a piso', 'Un rinconcito para relajarte', 'Recibe la visita de tus amigos', 'Descubre la historia, recuerdo a recuerdo'],
@@ -123,7 +123,7 @@ function page(code) {
   const store = PLAY_URL
     ? `<a class="btn btn-store" href="${PLAY_URL}" rel="noopener">${esc(T.get)}</a>`
     : `<span class="pill">${esc(T.soon)}</span>`;
-  const feats = T.feats.map(f => `      <li class="feat"><span class="feat-ico" aria-hidden="true">${f[0]}</span><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></li>`).join('\n');
+  const feats = T.feats.map(f => `      <li class="feat"><img class="feat-ico" src="/assets/img/feat/${f[0]}.webp" width="72" height="72" alt="" loading="lazy"><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></li>`).join('\n');
   const shots = T.shots.map((cap, i) => {
     const n = i + 1;
     return `      <li><button class="shot" type="button" data-full="/assets/shots/${code}/${n}.webp" data-cap="${esc(cap)}">` +
