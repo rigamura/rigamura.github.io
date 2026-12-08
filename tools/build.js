@@ -25,7 +25,6 @@ const STR = {
     tagline: 'Plante, colha e crie poções com seu slime numa clareira mágica.',
     watch: 'Ver o trailer', soon: 'Em breve na Google Play', get: 'Baixar na Google Play',
     trailerTitle: 'Conheça a clareira', trailerPlay: 'Assistir ao trailer',
-    trailerNote: 'O vídeo abre no player do YouTube.',
     gameTitle: 'Uma fazenda tranquila, cheia de coisas para descobrir',
     gameLead: 'Uma clareira mágica no meio da floresta, um caldeirão borbulhando e um slime mago cheio de vontade de cuidar de tudo. Feito para relaxar alguns minutos por vez.',
     feats: [
@@ -56,7 +55,6 @@ const STR = {
     tagline: 'Plant, harvest and brew potions with your slime in a magical clearing.',
     watch: 'Watch the trailer', soon: 'Coming soon to Google Play', get: 'Get it on Google Play',
     trailerTitle: 'Meet the clearing', trailerPlay: 'Watch the trailer',
-    trailerNote: 'The video opens in the YouTube player.',
     gameTitle: 'A peaceful farm, full of things to discover',
     gameLead: 'A magical clearing deep in the forest, a bubbling cauldron and a little wizard slime ready to take care of it all. Made to be enjoyed a few minutes at a time.',
     feats: [
@@ -87,7 +85,6 @@ const STR = {
     tagline: 'Planta, cosecha y crea pociones con tu slime en un claro mágico.',
     watch: 'Ver el tráiler', soon: 'Próximamente en Google Play', get: 'Descargar en Google Play',
     trailerTitle: 'Conoce el claro', trailerPlay: 'Ver el tráiler',
-    trailerNote: 'El video se abre en el reproductor de YouTube.',
     gameTitle: 'Una granja tranquila, llena de cosas por descubrir',
     gameLead: 'Un claro mágico en medio del bosque, un caldero burbujeante y un slime mago con muchas ganas de cuidarlo todo. Hecho para relajarte unos minutos a la vez.',
     feats: [
@@ -149,8 +146,8 @@ ${alternates}
 <meta property="og:image" content="${SITE}/assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#3b2466">
-<link rel="icon" href="/assets/img/icon-192.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="icon" href="/assets/img/studio-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/studio-192.png">
 <link rel="preload" href="/assets/fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 ${code === 'pt-BR' ? `<script>
@@ -162,7 +159,7 @@ if(w==='en')location.replace('/en/'+location.hash);else if(w==='es')location.rep
 ` : ''}</head>
 <body>
 <header class="top" id="top">
-  <a class="brand" href="/${L.dir}"><img src="/assets/img/icon.webp" width="36" height="36" alt=""><span>Rigamura Studios</span></a>
+  <a class="brand" href="/${L.dir}"><img src="/assets/img/studio.webp" width="40" height="40" alt=""><span>Rigamura Studios</span></a>
   <nav class="nav" aria-label="${esc(T.navGame)}">
     <a href="#game">${esc(T.navGame)}</a>
     <a href="#gallery">${esc(T.navGallery)}</a>
@@ -195,7 +192,6 @@ if(w==='en')location.replace('/en/'+location.hash);else if(w==='es')location.rep
         <span class="play" aria-hidden="true"></span>
       </button>
     </div>
-    <p class="note">${esc(T.trailerNote)}</p>
   </div>
 </section>
 
@@ -229,7 +225,7 @@ ${shots}
 
 <section class="band" id="studio">
   <div class="wrap studio">
-    <img src="/assets/img/icon.webp" width="120" height="120" alt="" loading="lazy">
+    <img src="/assets/img/studio.webp" width="140" height="140" alt="" loading="lazy">
     <div>
       <h2>${esc(T.studioTitle)}</h2>
       <p>${esc(T.studioText)}</p>
