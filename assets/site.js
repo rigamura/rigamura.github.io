@@ -5,6 +5,10 @@
     a.addEventListener('click', function () { try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {} });
   });
 
+  // Ceu da abertura: quem pede menos movimento no aparelho ve a imagem parada.
+  var sky = document.querySelector('.sky-video');
+  if (sky && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { sky.removeAttribute('autoplay'); sky.pause(); }
+
   // Trailer: o player do YouTube so carrega quando a pessoa toca (dominio sem cookies).
   document.querySelectorAll('.video-btn').forEach(function (b) {
     b.addEventListener('click', function () {

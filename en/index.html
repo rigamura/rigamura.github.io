@@ -21,9 +21,8 @@
 <link rel="icon" href="/assets/img/studio-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/studio-192.png">
 <link rel="preload" href="/assets/fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="/assets/img/sky/1.webp" as="image" type="image/webp">
+<link rel="preload" href="/assets/img/sky-poster.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="/assets/site.css">
-<style>.sky{animation-duration:56s}.sky0{background-image:url(/assets/img/sky/1.webp);animation-name:sky0}@keyframes sky0{0%,12.500%{opacity:1}12.518%,100%{opacity:0}}.sky1{background-image:url(/assets/img/sky/2.webp);animation-name:sky1}@keyframes sky1{0%,7.143%{opacity:0}12.500%,25.000%{opacity:1}25.018%,100%{opacity:0}}.sky2{background-image:url(/assets/img/sky/3.webp);animation-name:sky2}@keyframes sky2{0%,19.643%{opacity:0}25.000%,37.500%{opacity:1}37.518%,100%{opacity:0}}.sky3{background-image:url(/assets/img/sky/4.webp);animation-name:sky3}@keyframes sky3{0%,32.143%{opacity:0}37.500%,50.000%{opacity:1}50.018%,100%{opacity:0}}.sky4{background-image:url(/assets/img/sky/5.webp);animation-name:sky4}@keyframes sky4{0%,44.643%{opacity:0}50.000%,62.500%{opacity:1}62.518%,100%{opacity:0}}.sky5{background-image:url(/assets/img/sky/6.webp);animation-name:sky5}@keyframes sky5{0%,57.143%{opacity:0}62.500%,75.000%{opacity:1}75.018%,100%{opacity:0}}.sky6{background-image:url(/assets/img/sky/7.webp);animation-name:sky6}@keyframes sky6{0%,69.643%{opacity:0}75.000%,87.500%{opacity:1}87.518%,100%{opacity:0}}.sky7{background-image:url(/assets/img/sky/8.webp);animation-name:sky7}@keyframes sky7{0%,82.143%{opacity:0}87.500%,100%{opacity:1}}.sky8{background-image:url(/assets/img/sky/1.webp);animation-name:sky8}@keyframes sky8{0%,94.643%{opacity:0}100%{opacity:1}}</style>
 </head>
 <body>
 <header class="top" id="top">
@@ -39,7 +38,7 @@
 
 <main>
 <section class="hero">
-  <div class="hero-bg" aria-hidden="true"><div class="sky sky0"></div><div class="sky sky1"></div><div class="sky sky2"></div><div class="sky sky3"></div><div class="sky sky4"></div><div class="sky sky5"></div><div class="sky sky6"></div><div class="sky sky7"></div><div class="sky sky8"></div></div>
+  <div class="hero-bg" aria-hidden="true"><video class="sky-video" autoplay muted loop playsinline preload="auto" poster="/assets/img/sky-poster.webp" tabindex="-1"><source src="/assets/video/sky.webm" type="video/webm"><source src="/assets/video/sky.mp4" type="video/mp4"></video></div>
   <div class="hero-in">
     <p class="kicker">A cozy farm game for Android</p>
     <h1><img class="logo" src="/assets/img/logo.webp" width="900" height="365" alt="Slime Story: Farm &amp; Craft"></h1>
