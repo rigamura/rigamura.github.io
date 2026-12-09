@@ -33,8 +33,11 @@ h2 { font-size: clamp(1.8rem, 4.2vw, 2.7rem); color: var(--purple); text-align: 
 @media (max-width: 760px) { .nav { display: none; } .langs { margin-left: auto; } }
 
 /* abertura */
-.hero { position: relative; min-height: min(92vh, 860px); display: grid; place-items: center; text-align: center; color: #fff; overflow: hidden; padding: 110px 20px 90px; }
-.hero-bg { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(42, 22, 80, .30) 0%, rgba(42, 22, 80, .18) 40%, rgba(42, 22, 80, .86) 100%), url("/assets/img/hero.webp") center / cover no-repeat; transform: scale(1.03); }
+.hero { position: relative; min-height: min(92vh, 860px); display: grid; place-items: end center; text-align: center; color: #fff; overflow: hidden; padding: 200px 20px 80px; }
+.hero-bg { position: absolute; inset: 0; background: #2a1650; overflow: hidden; }
+.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(42, 22, 80, .34) 0%, rgba(42, 22, 80, .16) 38%, rgba(42, 22, 80, .88) 100%); }
+.sky { position: absolute; inset: 0; background: center top / cover no-repeat; opacity: 0; animation-timing-function: linear; animation-iteration-count: infinite; will-change: opacity; }
+.sky0 { opacity: 1; }
 .hero-in { position: relative; width: min(760px, 100%); }
 .kicker { margin: 0 0 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; color: #ffe9b0; text-shadow: 0 2px 8px rgba(0, 0, 0, .5); }
 .logo { width: min(620px, 88%); margin: 0 auto; filter: drop-shadow(0 10px 22px rgba(20, 8, 40, .55)); }
@@ -114,4 +117,4 @@ h2 { font-size: clamp(1.8rem, 4.2vw, 2.7rem); color: var(--purple); text-align: 
 @media (max-width: 620px) { .lightbox figure { padding: 60px 8px 24px; } .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; } }
 
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } .sky { animation: none !important; } }

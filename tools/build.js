@@ -109,6 +109,26 @@ const STR = {
   },
 };
 
+
+// Ceu da abertura: N fotos da mesma vista do jogo em horas diferentes, trocando em loop (so opacidade, leve para o aparelho).
+// A ultima camada repete a primeira para o loop fechar sem salto.
+const SKY_N = 8, SKY_SLOT = 7, SKY_FADE = 3;   // fotos, segundos por foto, segundos de transicao
+function skyCss() {
+  const T = SKY_N * SKY_SLOT, pc = t => (100 * t / T).toFixed(3) + '%';
+  let css = '.sky{animation-duration:' + T + 's}';
+  for (let i = 0; i <= SKY_N; i++) {
+    const src = '/assets/img/sky/' + ((i % SKY_N) + 1) + '.webp';
+    let kf;
+    if (i === 0) kf = '0%,' + pc(SKY_SLOT) + '{opacity:1}' + pc(SKY_SLOT + 0.01) + ',100%{opacity:0}';
+    else if (i === SKY_N) kf = '0%,' + pc(T - SKY_FADE) + '{opacity:0}100%{opacity:1}';
+    else if (i === SKY_N - 1) kf = '0%,' + pc(i * SKY_SLOT - SKY_FADE) + '{opacity:0}' + pc(i * SKY_SLOT) + ',100%{opacity:1}';
+    else kf = '0%,' + pc(i * SKY_SLOT - SKY_FADE) + '{opacity:0}' + pc(i * SKY_SLOT) + ',' + pc((i + 1) * SKY_SLOT) + '{opacity:1}' + pc((i + 1) * SKY_SLOT + 0.01) + ',100%{opacity:0}';
+    css += '.sky' + i + '{background-image:url(' + src + ');animation-name:sky' + i + '}@keyframes sky' + i + '{' + kf + '}';
+  }
+  return css;
+}
+const skyLayers = () => Array.from({ length: SKY_N + 1 }, (_, i) => '<div class="sky sky' + i + '"></div>').join('');
+
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 function page(code) {
@@ -149,7 +169,9 @@ ${alternates}
 <link rel="icon" href="/assets/img/studio-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/studio-192.png">
 <link rel="preload" href="/assets/fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/assets/img/sky/1.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="/assets/site.css">
+<style>${skyCss()}</style>
 ${code === 'pt-BR' ? `<script>
 // Primeira visita na raiz: manda para o idioma do navegador. Quem escolhe um idioma nos botoes fica nele.
 (function(){try{var c=localStorage.getItem('lang');var n=(navigator.language||'').toLowerCase();
@@ -171,7 +193,7 @@ if(w==='en')location.replace('/en/'+location.hash);else if(w==='es')location.rep
 
 <main>
 <section class="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-bg" aria-hidden="true">${skyLayers()}</div>
   <div class="hero-in">
     <p class="kicker">${esc(T.kicker)}</p>
     <h1><img class="logo" src="/assets/img/logo.webp" width="900" height="365" alt="Slime Story: Farm &amp; Craft"></h1>
