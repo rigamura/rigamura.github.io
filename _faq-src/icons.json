@@ -1,0 +1,33 @@
+{
+  "_doc": "Ícones do FAQ: SÓ os que a HUD do jogo mostra (levantados em 2026-11-29 lendo os Image da HUD na cena, com o jogo rodando; o David reprovou a 1ª versão com artes sem uso). 'hud' = o objeto da HUD que usa a arte. 'terms' = nomes (pt e en) que ganham o ícone quando aparecem como 'Termo:' num tópico de lista. 'sections' = ícone ao lado do título de cada seção. Gerar as cópias: powershell -ExecutionPolicy Bypass -File make-icons.ps1; depois node build.js.",
+  "icons": {
+    "gold": { "src": "Art/UI/Gemini/icon_gold.png", "hud": "GoldPill/GoldIcon", "terms": ["Ouro", "Gold"] },
+    "essence": { "src": "Art/UI/Gemini/icon_essence.png", "hud": "EssencePill/EssenceIcon", "terms": ["Essência", "Essence"] },
+    "seeds": { "src": "Art/UI/Gemini/icon_seeds.png", "hud": "SeedPanel/Icon/Glyph", "terms": [] },
+    "cauldron": { "src": "Art/UI/Gemini/icon_cauldron.png", "hud": "BottomMenuBar/ExchangeButton/Icon", "terms": ["Transmutação", "Transmutation", "Fogos (Leve, Arcana, Mítico)", "Fires (Light, Arcane, Mythic)"] },
+    "inventory": { "src": "Art/UI/Gemini/icon_inventory.png", "hud": "BottomMenuBar/InventoryOpenButton/Icon", "terms": ["Consumível", "Consumable"] },
+    "craft": { "src": "Art/UI/Gemini/icon_craft.png", "hud": "BottomMenuBar/CraftOpenButton/Icon", "terms": ["Material"] },
+    "album": { "src": "Art/UI/Gemini/icon_album.png", "hud": "BottomMenuBar/AlbumOpenButton/Icon", "terms": ["Colecionável", "Collectible", "Fragmento de Memória", "Memory Fragment"] },
+    "wardrobe": { "src": "Art/UI/Gemini/icon_wardrobe.png", "hud": "BottomMenuBar/WardrobeOpenButton/Icon", "terms": [] },
+    "school": { "src": "Art/UI/Gemini/icon_school.png", "hud": "BottomMenuBar/SlimeSchoolOpenButton/Icon", "terms": [] },
+    "achievements": { "src": "Art/UI/Gemini/icon_achievements.png", "hud": "BottomMenuBar/AchievementsOpenButton/Icon", "terms": [] },
+    "titles": { "src": "Art/UI/Gemini/icon_titles.png", "hud": "BottomMenuBar/TitleSelectOpenButton/Icon", "terms": [] },
+    "store": { "src": "Art/UI/Gemini/icon_store_real.png", "hud": "StoreHudButton/Icon", "terms": [] },
+    "friends": { "src": "Art/UI/ItemIcons/UI/ui_friends.png", "hud": "FriendsHudButton/Icon", "terms": ["Placar", "Ranking"] },
+    "gift": { "src": "Art/UI/ItemIcons/UI/ui_gift.png", "hud": "GiftHudButton/Icon", "terms": [] },
+    "minigames": { "src": "Art/UI/MiniGames/mg_hud_glyph.png", "hud": "MiniGamesHudButton/Icon", "terms": [] },
+    "season": { "src": "Art/UI/ItemIcons/UI/uni_timer.png", "hud": "SeasonHudButton/Icon", "terms": [] },
+    "settings": { "src": "Art/UI/Gemini/icon_settings_gear.png", "hud": "SettingsOpenButton/Icon", "terms": [] },
+    "music": { "src": "Resources/Care/Music/mus_vinyl.png", "hud": "MusicHudButton/Icon", "terms": [] },
+    "care": { "src": "Resources/Care/Dishes/hud_care.png", "hud": "CareHudButton/Icon", "terms": ["Alimentação", "Feeding", "Carinho", "Affection"] },
+    "sleep": { "src": "Resources/Care/Dishes/icon_care_sleep.png", "hud": "SleepHudButton/Icon", "terms": ["Descanso", "Rest"] },
+    "study": { "src": "Art/UI/ItemIcons/UI/uni_study.png", "hud": "StudyHudButton/Icon", "terms": [] },
+    "watering": { "src": "Art/UI/Watering/watering_can.png", "hud": "WateringHudButton/Icon", "terms": [] },
+    "missions": { "src": "Art/UI/DailyQuests/dq_hud_icon.png", "hud": "DailyMissionsHudButton/Icon", "terms": [] },
+    "follow": { "src": "Art/UI/ItemIcons/UI/ui_follow.png", "hud": "FollowSlimeButton/Icon", "terms": [] }
+  },
+  "sections": {
+    "1": "care", "2": "seeds", "3": "cauldron", "4": "school", "5": "wardrobe", "6": "store",
+    "7": "friends", "8": "minigames", "10": "season", "11": "settings", "12": "settings"
+  }
+}
