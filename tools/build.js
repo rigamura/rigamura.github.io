@@ -11,9 +11,9 @@ const SITE = 'https://rigamurastudios.com';
 const EMAIL = 'rigamurastudios@gmail.com';
 
 const LANGS = {
-  'pt-BR': { dir: '', html: 'pt-BR', name: 'Português', short: 'PT', video: 'R5x9vtmtqgk', legal: '', faq: '' },
-  'en':    { dir: 'en/', html: 'en', name: 'English', short: 'EN', video: '3IY3Z4w1334', legal: '-en', faq: 'en.html' },
-  'es':    { dir: 'es/', html: 'es', name: 'Español', short: 'ES', video: 'SbH_gSYdL0k', legal: '-es', faq: 'es.html' },
+  'pt-BR': { dir: '', html: 'pt-BR', name: 'Português', short: 'PT', video: 'xvmNNQ6_eec', legal: '', faq: '' },
+  'en':    { dir: 'en/', html: 'en', name: 'English', short: 'EN', video: 'E8lvjYxuw5M', legal: '-en', faq: 'en.html' },
+  'es':    { dir: 'es/', html: 'es', name: 'Español', short: 'ES', video: 'C4zpZ9JP4OA', legal: '-es', faq: 'es.html' },
 };
 
 const STR = {
